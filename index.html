@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download — Intelligent Download Manager</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --card: #1a2332;
+      --text: #e7ecf3;
+      --muted: #9aa8bc;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --border: #2a3548;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+    .brand { display: flex; align-items: center; gap: 0.9rem; }
+    .brand-icon { width: 52px; height: 52px; flex: 0 0 auto; }
+    h1 { font-size: 1.75rem; margin: 0; }
+    .subtitle { color: var(--muted); margin-bottom: 2rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+    }
+    .card h2 { margin-top: 0; font-size: 1.1rem; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.85rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      margin-top: 0.5rem;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn-secondary {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn-secondary:hover { border-color: var(--muted); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-top: 0.75rem; }
+    ol { padding-left: 1.25rem; color: var(--muted); }
+    ol li { margin-bottom: 0.35rem; }
+    code {
+      background: #0b0f14;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.85em;
+    }
+    .checksum {
+      font-family: ui-monospace, monospace;
+      font-size: 0.75rem;
+      word-break: break-all;
+      color: var(--muted);
+    }
+    .link-accent {
+      color: var(--accent);
+    }
+    .muted-list {
+      color: var(--muted);
+      padding-left: 1.25rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="brand">
+      <img class="brand-icon" src="idm-icon.svg" alt="" />
+      <h1>Intelligent Download Manager</h1>
+    </header>
+    <p class="subtitle">Version 1.4.1 — Desktop app with browser integration. No Python or code editor required.</p>
+
+    <div class="card">
+      <h2>Windows (recommended)</h2>
+      <p>Step-by-step installer with Terms &amp; Conditions. Installs to Program Files and sets up shortcuts.</p>
+      <a class="btn" href="https://github.com/oyedee01/idm-test-downloads/releases/latest/download/IDM-1.4.1-Windows-Setup.exe" download>
+        Download for Windows
+      </a>
+      <p class="meta">Windows 10 or later · 64-bit · 34.4 MB · Test release 1.4.1</p>
+      <p class="meta checksum" id="win-sha">SHA-256: 2e3c667ba61bce396a01f6904eddec27fc546bfd88edbe6e4f5a037953ad7f85</p>
+      <p class="meta">Prefer the portable version? <a class="link-accent" href="https://github.com/oyedee01/idm-test-downloads/releases/latest/download/IDM-1.4.1-Windows.zip">Download the 47.4 MB ZIP</a>.</p>
+      <p class="meta">This test build is not code-signed, so Windows may show an unknown-publisher warning. Only install it if you trust the person who sent you this test link.</p>
+    </div>
+
+    <div class="card">
+      <h2>Install the app</h2>
+      <ol>
+        <li>Download and open <code>IDM-1.4.1-Windows-Setup.exe</code>.</li>
+        <li>Review the terms, then follow the installer. The default location is <code>C:\Program Files\Intelligent Download Manager</code>.</li>
+        <li>When setup finishes, open Intelligent Download Manager from the Start menu and sign in if prompted.</li>
+      </ol>
+      <p class="meta">The installer creates a Start menu shortcut called <strong>Browser Extension Folder</strong>. You will use it in the next step.</p>
+    </div>
+
+    <div class="card">
+      <h2>Enable the extension in Chrome</h2>
+      <ol>
+        <li>Open Chrome and enter <code>chrome://extensions</code> in the address bar.</li>
+        <li>Turn on <strong>Developer mode</strong> using the switch near the top right.</li>
+        <li>Choose <strong>Load unpacked</strong>.</li>
+        <li>In the folder picker, select <code>C:\Program Files\Intelligent Download Manager\Extension</code>, then choose <strong>Select Folder</strong>. If you installed IDM somewhere else, select its <code>Extension</code> folder. The Start menu shortcut <strong>Browser Extension Folder</strong> opens that folder in File Explorer if you need to locate it.</li>
+        <li>Confirm that <strong>IDM Browser Bridge</strong> appears in Chrome's extension list and is enabled.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Enable the extension in Microsoft Edge (optional)</h2>
+      <ol>
+        <li>Open Edge and enter <code>edge://extensions</code> in the address bar.</li>
+        <li>Turn on <strong>Developer mode</strong>.</li>
+        <li>Choose <strong>Load unpacked</strong>, then select the same installed <code>Extension</code> folder shown above.</li>
+        <li>Check that <strong>IDM Browser Bridge</strong> is enabled.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Try a test download</h2>
+      <ol>
+        <li>Keep Intelligent Download Manager running.</li>
+        <li>In your browser, start downloading a file from a site you are allowed to use.</li>
+        <li>Confirm that IDM offers the download and opens its own progress window. The main dashboard keeps the download history.</li>
+        <li>After it finishes, check that the file opens and that its name and size look right.</li>
+      </ol>
+      <p class="meta">To report a problem, tell the person who invited you which browser and Windows version you used, what you clicked, and what happened. A screenshot of any error is helpful.</p>
+    </div>
+  </div>
+
+  <!-- The hosted downloads folder should contain the installer and release-manifest.json. -->
+  <script>
+    fetch("release-manifest.json")
+      .then((r) => r.ok ? r.json() : null)
+      .then((data) => {
+        if (!data || !data.artifacts) return;
+        const win = data.artifacts.find((a) => a.file.includes("Windows-Setup"));
+        if (win) {
+          document.getElementById("win-sha").textContent =
+            "SHA-256: " + win.sha256 + " (" + Math.round(win.size / 1024) + " KB)";
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
+
