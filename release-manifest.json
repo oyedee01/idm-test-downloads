@@ -1,15 +1,15 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.3.1",
   "artifacts": [
     {
-      "file": "IDM-1.4.3-Windows-Setup.exe",
-      "sha256": "86320f165ad2f3dd75fe6527ea326dcd889f5417a34756068ef46d092813f717",
-      "size": 34440952
+      "file": "IDM-1.4.3.1-Windows-Setup.exe",
+      "sha256": "654bd24381edeca2580bb882b768772242413b845c801ff305551502456a414d",
+      "size": 34458519
     },
     {
-      "file": "IDM-1.4.3-Windows.zip",
-      "sha256": "cd895f99cb9c368e1f07bd87eb17479978a71a45447f18523f50747f8d733d45",
-      "size": 47428085
+      "file": "IDM-1.4.3.1-Windows.zip",
+      "sha256": "ed8f57792bd2fb5134b31309ce75daedd8b2807275d1ee4b1f8a7c6dcaa7914e",
+      "size": 47433364
     }
   ]
 }

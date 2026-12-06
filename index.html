@@ -86,28 +86,28 @@
       <img class="brand-icon" src="idm-icon.svg" alt="" />
       <h1>Intelligent Download Manager</h1>
     </header>
-    <p class="subtitle">Version 1.4.3 — Desktop app with browser integration. No Python or code editor required.</p>
+    <p class="subtitle">Version 1.4.3.1 — Desktop app with browser integration. No Python or code editor required.</p>
 
     <div class="card">
       <h2>Windows (recommended)</h2>
       <p>Step-by-step installer with Terms &amp; Conditions. Installs to Program Files and sets up shortcuts.</p>
-      <a class="btn" href="https://github.com/oyedee01/idm-test-downloads/releases/latest/download/IDM-1.4.3-Windows-Setup.exe" download>
+      <a class="btn" href="https://github.com/oyedee01/idm-test-downloads/releases/latest/download/IDM-1.4.3.1-Windows-Setup.exe" download>
         Download for Windows
       </a>
-      <p class="meta">Windows 10 or later · 64-bit · Test release 1.4.3</p>
+      <p class="meta">Windows 10 or later · 64-bit · Test release 1.4.3.1</p>
       <p class="meta checksum" id="win-sha">SHA-256: See release-manifest.json</p>
-      <p class="meta">Prefer the portable version? <a class="link-accent" href="https://github.com/oyedee01/idm-test-downloads/releases/latest/download/IDM-1.4.3-Windows.zip">Download the Windows ZIP</a>.</p>
+      <p class="meta">Prefer the portable version? <a class="link-accent" href="https://github.com/oyedee01/idm-test-downloads/releases/latest/download/IDM-1.4.3.1-Windows.zip">Download the Windows ZIP</a>.</p>
       <p class="meta">This test build is not code-signed, so Windows may show an unknown-publisher warning. Only install it if you trust the person who sent you this test link.</p>
     </div>
 
     <div class="card">
       <h2>Install the app</h2>
       <ol>
-        <li>Download and open <code>IDM-1.4.3-Windows-Setup.exe</code>.</li>
+        <li>Download and open <code>IDM-1.4.3.1-Windows-Setup.exe</code>.</li>
         <li>Review the terms, then follow the installer. The default location is <code>C:\Program Files\Intelligent Download Manager</code>.</li>
         <li>When setup finishes, open Intelligent Download Manager from the Start menu and sign in if prompted.</li>
       </ol>
-      <p class="meta">After installation, open IDM once. It prepares the extension in your Windows user folder. Use the Start menu shortcut <strong>Browser Extension Folder</strong> to open that exact folder. Do not load the copy inside Program Files.</p>
+      <p class="meta">After installation, open IDM once and leave it running while you use the browser extension. The first launch prepares the extension in your Windows user folder. Use the Start menu shortcut <strong>Browser Extension Folder</strong> to open that exact folder. Do not load a copy from Program Files.</p>
     </div>
 
     <div class="card">
@@ -116,10 +116,10 @@
         <li>Open Chrome and enter <code>chrome://extensions</code> in the address bar.</li>
         <li>Turn on <strong>Developer mode</strong> using the switch near the top right.</li>
         <li>If an older IDM Browser Bridge is already installed, remove it first.</li>
-        <li>Choose <strong>Load unpacked</strong>.</li>
         <li>Choose <strong>Load unpacked</strong>. In the folder picker, select the folder opened by the Start menu shortcut <strong>Browser Extension Folder</strong>, then choose <strong>Select Folder</strong>. For a portable install or if that shortcut is unavailable, select <code>%LOCALAPPDATA%\Intelligent Download Manager\Extension</code> (usually <code>C:\Users\&lt;your name&gt;\AppData\Local\Intelligent Download Manager\Extension</code>). This user-folder copy is the one Chrome must load so IDM can refresh its local connection settings.</li>
         <li>Confirm that <strong>IDM Browser Bridge</strong> appears in Chrome's extension list and is enabled.</li>
-        <li>Keep IDM open. Click the IDM Browser Bridge icon, choose <strong>Connect to IDM</strong>, and allow Chrome's local connection prompt if it appears. Wait until the popup says the connection is enabled.</li>
+        <li>Keep IDM open. If the extension icon is hidden, open Chrome's Extensions menu and pin <strong>IDM Browser Bridge</strong>.</li>
+        <li>Open the extension popup and click <strong>Connect to IDM</strong>. If Chrome asks to let the extension connect to devices on your local network, choose <strong>Allow</strong>. Wait for the connected message before starting a browser download.</li>
       </ol>
     </div>
 
@@ -130,7 +130,7 @@
         <li>Turn on <strong>Developer mode</strong>.</li>
         <li>If an older IDM Browser Bridge is already installed, remove it first.</li>
         <li>Choose <strong>Load unpacked</strong>, then select the same user-folder extension directory: <code>%LOCALAPPDATA%\Intelligent Download Manager\Extension</code>. The Start menu shortcut <strong>Browser Extension Folder</strong> opens it in File Explorer.</li>
-        <li>Keep IDM open. Check that <strong>IDM Browser Bridge</strong> is enabled, click its icon, choose <strong>Connect to IDM</strong>, and allow the local connection prompt if it appears. Wait for the connected status.</li>
+        <li>Keep IDM open. Check that <strong>IDM Browser Bridge</strong> is enabled, open its popup, click <strong>Connect to IDM</strong>, and allow Edge's local network prompt if it appears. Wait for the connected message.</li>
       </ol>
     </div>
 
@@ -138,19 +138,21 @@
       <h2>Try a test download</h2>
       <ol>
         <li>Keep Intelligent Download Manager running and confirm the extension says it is connected.</li>
-        <li>In your browser, start downloading a file from a site you are allowed to use.</li>
-        <li>Confirm that IDM offers the download and opens its own progress window. The main dashboard keeps the download history.</li>
-        <li>After it finishes, check that the file opens and that its name and size look right.</li>
+        <li>Start a file download from a site you are allowed to use. After IDM accepts it, the browser's copy is stopped and IDM asks what you want to do.</li>
+        <li>Choose <strong>Download Now</strong> to begin, <strong>Download Later</strong> to keep it paused, or <strong>Cancel</strong> to discard it.</li>
+        <li>Each active file gets its own progress window. The main dashboard stays closed unless you open it and keeps the download history.</li>
+        <li>Incomplete data stays in IDM's hidden staging area; the finished file appears in the chosen download folder only after completion. Then check that it opens and its name and size look right.</li>
       </ol>
-      <p class="meta">To report a problem, tell the person who invited you which browser and Windows version you used, what you clicked, and what happened. A screenshot of any error is helpful.</p>
+      <p class="meta">The extension popup also lets you paste and send a link, refresh the download list, and change the speed cap. These controls require IDM to be open and connected. To report a problem, share your browser and Windows version, what you clicked, and a screenshot of any error.</p>
     </div>
     <div class="card">
       <h2>If the extension cannot reach IDM</h2>
       <ol>
-        <li>Make sure Intelligent Download Manager is open.</li>
-        <li>Open the extension popup and click <strong>Connect to IDM</strong>. Approve Chrome's local connection prompt if shown.</li>
-        <li>Confirm Chrome loaded the extension from <code>%LOCALAPPDATA%\Intelligent Download Manager\Extension</code>, not the app's Program Files folder.</li>
-        <li>If an older IDM Browser Bridge is still listed, remove it, load the current folder unpacked again, then click <strong>Connect to IDM</strong>.</li>
+        <li>Make sure Intelligent Download Manager is open and has been launched at least once after installation.</li>
+        <li>Open the extension popup and click <strong>Connect to IDM</strong>. Approve the browser's local network prompt if shown.</li>
+        <li>If the popup says the token is invalid, remove the old IDM Browser Bridge from the browser and load the folder opened by the Start menu shortcut <strong>Browser Extension Folder</strong> again. This refreshes the extension copy that IDM updates with its connection settings.</li>
+        <li>If it says IDM could not be reached, confirm IDM is still open, then click <strong>Connect to IDM</strong> again and allow local network access. Do not load the copy inside Program Files.</li>
+        <li>If the extension is connected but a download stays in the browser, reconnect and retry. IDM only cancels the browser's copy after it accepts the download.</li>
       </ol>
     </div>
   </div>
